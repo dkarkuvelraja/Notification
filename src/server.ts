@@ -6,10 +6,8 @@ import { initSocket } from './socket/socketManager';
 import { startEmailWorker } from './queues/emailWorker';
 
 const server = http.createServer(app);
-console.log("HTTP server created");
 
 initSocket(server);
-console.log("Socket.IO initialized");
 
 startEmailWorker();
 
